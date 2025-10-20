@@ -1,27 +1,19 @@
-import { Stack, Tabs } from 'expo-router';
-import Ionicons from '@expo/vector-icons/Ionicons';
+import { NativeTabs, Icon, Label } from 'expo-router/unstable-native-tabs';
 
 export default function TabsLayout() {
   return (
-    <Tabs>
-      <Tabs.Screen
-        name='index'
-        options={{
-          title: 'Chat',
-          tabBarIcon: ({ color, size }) => (
-            <Ionicons name='chatbubble-outline' color={color} size={size} />
-          ),
-        }}
-      />
-      <Tabs.Screen
-        name='settings'
-        options={{
-          title: 'Settings',
-          tabBarIcon: ({ color, size }) => (
-            <Ionicons name='settings-outline' color={color} size={size  } />
-          ),
-        }}
-      />
-    </Tabs>
+    <NativeTabs>
+      <NativeTabs.Trigger name='chats'>
+        <Label>Chats</Label>
+        <Icon sf='house.fill' drawable='custom_android_drawable' />
+      </NativeTabs.Trigger>
+      <NativeTabs.Trigger name='settings'>
+        <Icon sf='gear' drawable='custom_settings_drawable' />
+        <Label>Settings</Label>
+      </NativeTabs.Trigger>
+      <NativeTabs.Trigger name='search' role='search'>
+        <Label>Search</Label>
+      </NativeTabs.Trigger>
+    </NativeTabs>
   );
 }

@@ -1,9 +1,9 @@
 import { Text, View } from 'react-native';
 
-export default function SignUpScreen() {
+export default function ChatScreen() {
   return (
     <View>
-      <Text>SignUp</Text>
+      <Text>Chat</Text>
     </View>
   );
 }

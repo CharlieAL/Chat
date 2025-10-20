@@ -5,7 +5,9 @@
     "baseUrl": ".",
     "paths": {
       "~/*": ["./src/*"],
-      "~/globalcss": ["./global.css"]
+      "~/components": ["./src/components"],
+      "~/lib": ["./src/lib"],
+      "~/hooks": ["./src/hooks"]
     }
   }
 }
